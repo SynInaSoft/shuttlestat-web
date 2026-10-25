@@ -19,7 +19,7 @@
 <body>
 
 <h1>ShuttleStat — Privacy Policy</h1>
-<p class="muted">Effective date: 2026-09-27 · Developer: SynIna Soft (synina)</p>
+<p class="muted">Effective date: 2026-10-25 (previous version: 2026-09-27) · Developer: SynIna Soft (synina)</p>
 
 <h2>The short version</h2>
 <p><strong>ShuttleStat keeps your records on your device.</strong> Teams, players, matches and statistics are stored in a local database and are never uploaded by the app. There are no accounts and no ads. The app does send <em>anonymous</em> usage and crash diagnostics (see "Analytics and diagnostics") and, if you buy Pro, the purchase is validated through RevenueCat. Nothing you record — names, scores, match data — leaves your device unless you export and share it yourself.</p>
@@ -31,8 +31,8 @@
 <p>To find out which features are used and to fix crashes, the app sends two kinds of anonymous technical data:</p>
 <table>
   <tr><th>What</th><th>Service</th><th>Contains</th><th>Does not contain</th></tr>
-  <tr><td>Usage events (e.g. "match started", "report shared", "paywall viewed")</td><td>PostHog</td><td>Event name, app version, device model and OS version, language, a random install identifier</td><td>Names, scores, match content, location, contacts, advertising identifiers</td></tr>
-  <tr><td>Crash reports</td><td>Sentry</td><td>Stack trace, app version, device model and OS version, the screens visited before the crash (with identifiers removed)</td><td>Names, scores, match content</td></tr>
+  <tr><td>Usage events (e.g. "match started", "report shared", "paywall viewed")</td><td>PostHog (United States)</td><td>Event name, app version, device model and OS version, the device's language and region settings (for example, en, US), a random install identifier</td><td>Names, scores, match content, location, IP address (not stored), contacts, advertising identifiers</td></tr>
+  <tr><td>Crash reports</td><td>Sentry (United States)</td><td>Stack trace, app version, device model and OS version, the screens visited before the crash (with identifiers removed), and a sample (about 10%) of performance timings such as app start-up and screen load times</td><td>Names, scores, match content, location, IP address (not stored)</td></tr>
 </table>
 <p>Both identifiers are random and are not linked to you as a person. They are not used for advertising and are not shared with third parties other than the processors named above. See <a href="https://posthog.com/privacy">PostHog's privacy policy</a> and <a href="https://sentry.io/privacy/">Sentry's privacy policy</a>.</p>
 
@@ -40,7 +40,7 @@
 <ul>
   <li>No account, email, or sign-up of any kind</li>
   <li>No advertising or advertising identifiers</li>
-  <li>No location, contacts, camera, microphone, or photo access</li>
+  <li>No location (precise or approximate), contacts, camera, microphone, or photo access</li>
   <li>No contents of your matches, rosters or statistics</li>
 </ul>
 
@@ -49,6 +49,17 @@
 
 <h2>Online features</h2>
 <p>This version has no online sharing features. The big scoreboard on a second screen (screen mirroring) shows data from your device only. If a future version adds optional live broadcasting, this policy will be updated to describe exactly what is sent, when, and how it is deleted — before that feature is switched on.</p>
+
+<h2>Service providers, international transfer and retention</h2>
+<p>To work and to improve, the app sends the data below to these services. It is sent over an encrypted connection (HTTPS) from time to time while you use the app.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong> (United States) — usage statistics: a random install identifier, screen and feature usage events, device type, operating system and app version, and the device's language and region settings (for example, en, US). Kept for 1 year, then deleted.</li>
+  <li><strong>Functional Software Inc. (Sentry)</strong> (United States) — crash and error reports: error details and code location, device type, operating system and app version, plus a sample (about 10%) of performance timings such as how long app start-up and screens take. Automatically deleted after 30 days.</li>
+  <li><strong>RevenueCat Inc.</strong> (United States) — purchase validation and restore: a random identifier and your purchase status. Kept until you ask us to delete it.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (United States) — checking for app updates: a random per-install identifier (EAS client ID), app version and platform (iOS or Android).</li>
+</ul>
+<p>Your device's IP address is processed by these services while communicating, but it is not stored with usage statistics or crash reports, and no location (precise or approximate) is collected. Transfers to the United States rely on the safeguards offered by those providers (for example, the EU Standard Contractual Clauses).</p>
+<p>How to refuse: uninstalling the app stops all sending. To have data that was already sent deleted, email <strong>syninasoft@gmail.com</strong>.</p>
 
 <h2>Children's privacy</h2>
 <p>ShuttleStat is a tool for coaches and players and does not knowingly collect any personal information from anyone, including children. Player names entered by a coach stay on the coach's device.</p>
@@ -69,7 +80,7 @@
 <div class="lang-divider"></div>
 
 <h1>셔틀스탯 — 개인정보처리방침</h1>
-<p class="muted">시행일: 2026-09-27 · 개발사: SynIna Soft (synina)</p>
+<p class="muted">시행일: 2026-10-25 (이전 판: 2026-09-27) · 개발사: SynIna Soft (synina)</p>
 
 <h2>요약</h2>
 <p><strong>셔틀스탯의 기록은 사용자의 기기에 저장됩니다.</strong> 팀, 선수, 경기, 통계는 기기 내 로컬 데이터베이스에 있으며 앱이 업로드하지 않습니다. 계정도 광고도 없습니다. 앱은 <em>익명</em> 사용 통계와 오류 진단만 전송하고("분석·진단" 절), Pro를 구매하면 RevenueCat이 구매를 확인합니다. 기록한 내용(이름·점수·경기 데이터)은 사용자가 직접 내보내 공유하지 않는 한 기기를 떠나지 않습니다.</p>
@@ -81,8 +92,8 @@
 <p>어떤 기능이 쓰이는지 알고 오류를 고치기 위해, 앱은 두 가지 익명 기술 데이터를 보냅니다.</p>
 <table>
   <tr><th>무엇</th><th>서비스</th><th>포함</th><th>포함하지 않음</th></tr>
-  <tr><td>사용 이벤트(예: "경기 시작", "리포트 공유", "Pro 화면 열림")</td><td>PostHog</td><td>이벤트 이름, 앱 버전, 기기 모델·OS 버전, 언어, 무작위 설치 식별자</td><td>이름, 점수, 경기 내용, 위치, 연락처, 광고 식별자</td></tr>
-  <tr><td>오류 보고</td><td>Sentry</td><td>스택 트레이스, 앱 버전, 기기 모델·OS 버전, 오류 전 이동한 화면(식별자는 제거)</td><td>이름, 점수, 경기 내용</td></tr>
+  <tr><td>사용 이벤트(예: "경기 시작", "리포트 공유", "Pro 화면 열림")</td><td>PostHog(미국)</td><td>이벤트 이름, 앱 버전, 기기 모델·OS 버전, 기기 언어·지역 설정(예: ko, KR), 무작위 설치 식별자</td><td>이름, 점수, 경기 내용, 위치, IP 주소(저장 안 함), 연락처, 광고 식별자</td></tr>
+  <tr><td>오류 보고</td><td>Sentry(미국)</td><td>스택 트레이스, 앱 버전, 기기 모델·OS 버전, 오류 전 이동한 화면(식별자는 제거), 앱 시작·화면 표시에 걸린 시간 같은 성능 측정값 표본(약 10%)</td><td>이름, 점수, 경기 내용, 위치, IP 주소(저장 안 함)</td></tr>
 </table>
 <p>두 식별자는 무작위이며 사용자 개인과 연결되지 않습니다. 광고에 쓰이지 않고 위 처리 서비스 외 제3자에게 제공되지 않습니다. <a href="https://posthog.com/privacy">PostHog 개인정보처리방침</a>, <a href="https://sentry.io/privacy/">Sentry 개인정보처리방침</a>을 참고하세요.</p>
 
@@ -90,7 +101,7 @@
 <ul>
   <li>계정·이메일·가입 절차 없음</li>
   <li>광고·광고 식별자 없음</li>
-  <li>위치·연락처·카메라·마이크·사진 접근 없음</li>
+  <li>위치(정밀·대략 모두)·연락처·카메라·마이크·사진 수집·접근 없음</li>
   <li>경기·명단·통계의 내용</li>
 </ul>
 
@@ -99,6 +110,17 @@
 
 <h2>온라인 기능</h2>
 <p>이 버전에는 온라인 공유 기능이 없습니다. 두 번째 화면의 점수판 크게 보기(화면 미러링)는 기기 안의 데이터만 보여 줍니다. 앞으로 선택형 라이브 중계가 추가되면, 무엇을 언제 보내고 어떻게 삭제하는지를 그 기능을 켜기 <em>전에</em> 이 방침에 적습니다.</p>
+
+<h2>처리 위탁·국외 이전·보관 기간</h2>
+<p>앱은 동작과 개선을 위해 아래 서비스로 다음 정보를 보냅니다. 앱을 쓰는 동안 암호화된 연결(HTTPS)로 수시로 전송됩니다.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong>(미국) — 사용 통계: 무작위 설치 ID, 화면·기능 사용 이벤트, 기기 종류·운영체제·앱 버전, 기기 언어·지역 설정(예: ko, KR). 1년 보관 뒤 삭제합니다.</li>
+  <li><strong>Functional Software Inc.(Sentry)</strong>(미국) — 오류 보고: 오류 내용과 코드 위치, 기기 종류·운영체제·앱 버전, 그리고 앱 시작·화면 표시에 걸린 시간 같은 성능 측정값 표본(약 10%). 30일 뒤 자동 삭제됩니다.</li>
+  <li><strong>RevenueCat Inc.</strong>(미국) — 구매 확인·복원: 무작위 식별자와 구매 상태. 삭제를 요청할 때까지 보관합니다.</li>
+  <li><strong>Expo(650 Industries, Inc.)</strong>(미국) — 앱 업데이트 확인: 설치마다 무작위로 만든 식별자(EAS 클라이언트 ID), 앱 버전, 플랫폼(iOS·Android).</li>
+</ul>
+<p>통신 과정에서 기기의 IP 주소가 각 서비스에서 처리되지만, 사용 통계·오류 보고에는 저장하지 않으며 위치(정밀·대략 모두)는 수집하지 않습니다. 미국으로의 이전은 각 제공자가 제공하는 보호조치(예: EU 표준계약조항)에 따릅니다.</p>
+<p>거부 방법: 앱을 삭제하면 모든 전송이 멈춥니다. 이미 보낸 정보의 삭제는 <strong>syninasoft@gmail.com</strong>으로 요청해 주세요.</p>
 
 <h2>아동의 개인정보</h2>
 <p>셔틀스탯은 코치와 선수를 위한 도구이며, 아동을 포함한 누구의 개인정보도 의도적으로 수집하지 않습니다. 코치가 입력한 선수 이름은 코치의 기기에만 남습니다.</p>
